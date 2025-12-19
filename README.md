@@ -1,29 +1,25 @@
-# Excel VBA: Recursive File Hyperlinker
-
-This Excel macro automatically creates clickable hyperlinks for a list of file names in a column. It searches through a "Head Folder" and all its subfolders to find matching files. 
-
-### Key Features
-- **Extension Agnostic**: Matches "Document1" to "Document1.pdf", "Document1.jpg", or "Document1.xlsx".
-- **Recursive Search**: Scans the main folder and every single subfolder inside it.
-- **Fast Execution**: Uses a Dictionary object to map files in memory, making it efficient even for large directories.
-- **Case Insensitive**: Matches "FILE_A" to "file_a.jpg" automatically.
+# Excel-Macros
+A collection of specialized VBA tools for Excel automation and data management.
 
 ---
 
-## 🛠 How to Install
+## 🔗 LinkFilesToColumn.bas
+This tool automatically turns file names in a column into clickable hyperlinks. It performs a **recursive search**, meaning it will find files hidden deep within subfolders and match them regardless of their file extension (PDF, JPEG, etc.).
 
-1. Open your Excel workbook.
-2. Press `Alt + F11` to open the VBA Editor.
-3. In the menu, go to **Insert** > **Module**.
-4. Copy and paste the code from the [Macro Code](#the-macro-code) section below into the window.
-5. Press `Alt + Q` to close the editor and return to Excel.
-6. Save your file as an **Excel Macro-Enabled Workbook (.xlsm)**.
+### 🚀 Features
+- **Smart Search**: Matches names like `Inv_101` to `Inv_101.pdf` or `Inv_101.jpg`.
+- **Deep Scan**: Searches the head folder and all sub-directories automatically.
+- **Fast**: Uses a dictionary map to handle thousands of files in seconds.
+
+### 🛠 Setup & Usage
+1. Open Excel and press `Alt + F11`.
+2. Go to **Insert > Module** and paste the [provided macro code](#).
+3. Press `Alt + F8` and run **LinkFilesToColumn**.
+4. **Select Range**: Highlight the cells containing the file names.
+5. **Select Folder**: Choose the "Head Folder" containing your files.
+
+### ⚠️ Notes
+- **Duplicates**: If two files have the same name in different folders, the first one found will be linked.
+- **Platform**: This macro uses the `FileSystemObject` and is designed for **Windows**.
 
 ---
-
-## 🚀 How to Use
-
-1. Press `Alt + F8`, select **LinkFilesToColumn**, and click **Run**.
-2. **Select Range**: When prompted, highlight the cells or the entire column containing your file names (e.g., Column A).
-3. **Select Folder**: A browser window will open. Select the "Head Folder" where your files are stored.
-4. **Done**: The macro will scan all subfolders and turn your text into clickable links. A summary message will appear when finished.
