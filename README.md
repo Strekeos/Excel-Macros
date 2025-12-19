@@ -13,7 +13,7 @@ This tool automatically turns file names in a column into clickable hyperlinks. 
 
 ### 🛠 Setup & Usage
 1. Open Excel and press `Alt + F11`.
-2. Go to **Insert > Module** and paste the [provided macro code](#).
+2. Go to **Insert > Module** and paste the [provided macro code](https://github.com/Strekeos/Excel-Macros/blob/main/LinkFilesToColumn.bas).
 3. Press `Alt + F8` and run **LinkFilesToColumn**.
 4. **Select Range**: Highlight the cells containing the file names.
 5. **Select Folder**: Choose the "Head Folder" containing your files.
